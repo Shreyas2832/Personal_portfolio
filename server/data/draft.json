@@ -1,0 +1,31 @@
+{
+  "profile": {
+    "name": "Shreyas Dorugade",
+    "title": "Software Engineer",
+    "location": "Mumbai, India",
+    "shortIntro": "Software Engineer based in Mumbai, India.",
+    "bio": "Software Engineer based in Mumbai, India.",
+    "aboutDetails": {
+      "background": "",
+      "whatIEnjoyBuilding": "",
+      "currentFocus": "",
+      "openToOpportunities": []
+    },
+    "profilePhotoUrl": "",
+    "email": "shreyas.dorugade@example.com",
+    "githubUrl": "",
+    "linkedinUrl": "",
+    "phone": "",
+    "resumeUrl": "",
+    "nowBuilding": "",
+    "updatedAt": "2026-11-19T15:54:19.921Z"
+  },
+  "projects": [],
+  "skills": [],
+  "experience": [],
+  "education": [],
+  "certifications": [],
+  "awards": [],
+  "testimonials": [],
+  "blogPosts": []
+}

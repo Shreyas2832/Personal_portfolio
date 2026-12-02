@@ -1,0 +1,22 @@
+{
+  "name": "personal-portfolio-workspace",
+  "version": "1.0.0",
+  "description": "Personal Portfolio & Content Management Admin Area",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"blue,green\" \"npm run dev:server\" \"npm run dev:client\"",
+    "build:client": "cd client && npm run build",
+    "build": "npm run build:client",
+    "start": "cd server && npm start",
+    "seed": "cd server && npm run seed",
+    "test:api": "cd server && npm test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
+

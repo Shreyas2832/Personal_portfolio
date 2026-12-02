@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build & Vercel outputs
+client/dist/
+.vercel/
+
+# Environment & Secrets
+.env
+.env.*
+server/.env
+server/.env.*
+!server/.env.example
+
+# Local runtime uploads, backups & admin auth hash
+server/uploads/
+!server/uploads/.gitkeep
+server/data/backups/
+!server/data/backups/.gitkeep
+server/data/auth.json
+
+# Design scratch archive
+stitch_dark_slate_color_palette/
+stitch_dark_slate_color_palette.zip
+
+# Local Windows npm workaround
+.npmrc
+client/.npmrc
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
